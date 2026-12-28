@@ -1,5 +1,11 @@
 # @deegital/nuxt-trustup-io-toasteo
 
+## 0.0.6
+
+### Patch Changes
+
+- 7f79db7: Published through npm trusted publishing (GitHub Actions OIDC), no npm token.
+
 ## 0.0.5
 
 ### Patch Changes
